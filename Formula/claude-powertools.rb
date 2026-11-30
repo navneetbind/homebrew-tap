@@ -1,8 +1,8 @@
 class ClaudePowertools < Formula
   desc "Browse, move and back up Claude chats, memory and MCP; manage multiple Claude app instances"
   homepage "https://github.com/navneetbind/claude-powertools"
-  url "https://github.com/navneetbind/claude-powertools/archive/refs/tags/v1.0.7.tar.gz"
-  sha256 "c4c16f33ce54540da369f073bd7b78b66069fd796f59947ce3b86703227a60ea"
+  url "https://github.com/navneetbind/claude-powertools/archive/refs/tags/v1.0.8.tar.gz"
+  sha256 "d31d261193f4f74a5037b5c137ce4aced1842e628bb4e1d76fb8275c1b948f9d"
   license :cannot_represent
   depends_on :macos
 
