@@ -1,6 +1,6 @@
 cask "claude-powertools" do
-  version "1.0.9"
-  sha256 "62164279c132cba7125b333e21ff616ebe0f7b0fb5faf2178a2d6527de5dfa66"
+  version "1.0.10"
+  sha256 "0707ee2e4d4f8118f4734804e0ccc6cbf5026ce1241c91b3d892765a9c2d0606"
 
   url "https://github.com/navneetbind/claude-powertools/archive/refs/tags/v#{version}.tar.gz"
   name "Claude PowerTools"
